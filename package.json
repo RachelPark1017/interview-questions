@@ -1,0 +1,22 @@
+{
+  "name": "interview-questions",
+  "version": "1.0.0",
+  "description": "2차 면접 컬처핏 질문 생성 CLI 도구",
+  "type": "module",
+  "bin": {
+    "interview-questions": "./bin/interview.mjs"
+  },
+  "scripts": {
+    "start": "node bin/interview.mjs",
+    "test": "node --test src/**/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "mammoth": "^1.12.0",
+    "ora": "^9.3.0",
+    "pdf-parse": "^2.4.5"
+  }
+}
