@@ -1,18 +1,39 @@
 {
-  "company": "회사명을 입력하세요",
-  "values": ["핵심가치1", "핵심가치2", "핵심가치3"],
-  "keywords": ["키워드1", "키워드2", "키워드3"],
-  "interviewStyle": "편안한 대화형",
+  "company": "엑셈 (EXEM)",
+  "values": [
+    "열정 (Passion) - 결과를 만드는 끝없는 탐색과 향상",
+    "신속 (Speed) - 애자일, 유연하고 빠른 대응",
+    "몰입 (Flow) - 마중물을 통한 깊은 몰입과 성장",
+    "성취·책임 (Professional) - 목표 이해, 스스로 찾아서 하는 일",
+    "협력·수용 (Partnership) - 함께 멀리, 다양성 인정, 열린 태도",
+    "투명·진정성 (Communication) - 적극적 정보 공유, 진심 소통"
+  ],
+  "keywords": [
+    "내적동기",
+    "지식생산",
+    "자기주도성",
+    "동료학습",
+    "전개일여",
+    "열정",
+    "애자일",
+    "몰입"
+  ],
+  "interviewStyle": "진정성 있는 깊은 대화형",
   "attitudeChecks": [
     {
       "name": "피드백 수용성",
-      "sampleQuestion": "이전 직장에서 본인의 업무 방식을 바꿔야 했던 경험이 있나요?",
+      "sampleQuestion": "이전 직장에서 본인의 업무 방식을 바꿔야 했던 경험이 있나요? 어떻게 대응하셨나요?",
       "observationPoint": "상대 탓 vs 본인 변화 중심 답변"
     },
     {
       "name": "조직 적응 유연성",
       "sampleQuestion": "새 조직의 방식이 본인 경험과 다를 때, 처음에 어떻게 접근하시나요?",
       "observationPoint": "\"내 방식이 더 좋다\" vs \"먼저 따라가 본다\""
+    },
+    {
+      "name": "비관심 업무 태도",
+      "sampleQuestion": "맡고 싶지 않은 업무를 배정받은 경험이 있나요? 어떻게 하셨나요?",
+      "observationPoint": "소극적 회피 vs 책임감 있는 수행"
     }
   ]
 }
