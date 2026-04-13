@@ -1,6 +1,18 @@
 {
-  "company": "우리 회사",
-  "values": ["협업", "주도성", "성장마인드", "고객중심"],
-  "keywords": ["혁신", "신뢰", "전문성"],
-  "interviewStyle": "편안한 대화형"
+  "company": "회사명을 입력하세요",
+  "values": ["핵심가치1", "핵심가치2", "핵심가치3"],
+  "keywords": ["키워드1", "키워드2", "키워드3"],
+  "interviewStyle": "편안한 대화형",
+  "attitudeChecks": [
+    {
+      "name": "피드백 수용성",
+      "sampleQuestion": "이전 직장에서 본인의 업무 방식을 바꿔야 했던 경험이 있나요?",
+      "observationPoint": "상대 탓 vs 본인 변화 중심 답변"
+    },
+    {
+      "name": "조직 적응 유연성",
+      "sampleQuestion": "새 조직의 방식이 본인 경험과 다를 때, 처음에 어떻게 접근하시나요?",
+      "observationPoint": "\"내 방식이 더 좋다\" vs \"먼저 따라가 본다\""
+    }
+  ]
 }
